@@ -8,13 +8,14 @@ Môn AC3010, học kỳ 26.1, lớp 174433, nhóm G12. Nộp ngày 24/12/2026.
 
 | Tệp hoặc thư mục | Nội dung |
 | --- | --- |
-| `Bao_cao_DienDom.docx` | Báo cáo, 29 trang |
-| `Mo_ta_use_case_DienDom.docx` | Mô tả 8 use case |
+| `Bao_cao_DienDom.docx` | Báo cáo, 38 trang, có mục lục |
+| `Mo_ta_use_case_DienDom.docx` | Mô tả 8 use case (báo cáo chép lại ở mục 2.3) |
 | `The_CRC_DienDom.docx` | 11 thẻ CRC |
 | `Project_Workbook_DienDom.xlsx` | Yêu cầu, truy vết, nhật ký rà soát |
 | `Slide_bao_ve_DienDom.pptx` | 13 slide bảo vệ, có ghi chú người nói |
 | `so_do/` | 17 sơ đồ, mỗi sơ đồ có `.drawio` để sửa và `.png` để xem |
 | `minh_chung/` | Ảnh chụp lúc bot chạy thử |
+| `giao_dien/` | 8 ảnh màn hình game dùng ở mục 1.3 của báo cáo |
 | `trang_ca_nhan/` | 5 trang HTML, mỗi người một trang: học nền PTTKHT từ số 0, giải thích phần của mình, chuẩn bị bảo vệ |
 
 ## Phân công
@@ -37,7 +38,8 @@ GitHub chỉ hiện mã của tệp HTML. Muốn xem trang thì tải về (Code
 - Viết lại các đoạn “Bản nháp do AI soạn” bằng lời của mình, ghi đóng góp thật ở mục 5.
 - Chốt kẽ hở gợi ý của UC-04: sửa game hay sửa REQ-07.
 - Mở sách giáo khoa kiểm lại số trang và kí hiệu điốt, LED.
-- Điền hết các chỗ trong [ngoặc vuông], rồi xuất PDF.
+- Sửa yêu cầu hoặc mô tả use case thì sửa cả mục 1.4, 2.3 trong báo cáo.
+- Điền hết các chỗ trong [ngoặc vuông]. Bấm vào mục lục, nhấn F9 để cập nhật số trang, rồi xuất PDF.
 
 ## Khai báo AI
 
