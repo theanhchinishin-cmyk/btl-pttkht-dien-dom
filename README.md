@@ -15,7 +15,7 @@ Môn AC3010, học kỳ 26.1, lớp 174433, nhóm G12. Nộp ngày 24/12/2026.
 | `Slide_bao_ve_DienDom.pptx` | 13 slide bảo vệ, có ghi chú người nói |
 | `so_do/` | 17 sơ đồ, mỗi sơ đồ có `.drawio` để sửa và `.png` để xem |
 | `minh_chung/` | Ảnh chụp lúc bot chạy thử |
-| `trang_ca_nhan/` | 5 trang HTML, mỗi người một trang |
+| `trang_ca_nhan/` | 5 trang HTML, mỗi người một trang: học nền PTTKHT từ số 0, giải thích phần của mình, chuẩn bị bảo vệ |
 
 ## Phân công
 
@@ -26,6 +26,8 @@ Môn AC3010, học kỳ 26.1, lớp 174433, nhóm G12. Nộp ngày 24/12/2026.
 | Nguyễn Công Thắng | 202412003 | UC-04 | `trang_ca_nhan/thang.html` |
 | Nguyễn Lê Hồng Nhung | 202411982 | UC-01, UC-07 | `trang_ca_nhan/nhung.html` |
 | Vũ Minh Phát | 202411983 | UC-02 | `trang_ca_nhan/phat.html` |
+
+Chưa biết gì về môn này thì mở trang của mình và đọc từ trên xuống. Phần 1 có 8 bài học nền, phần 2 giải thích từng sơ đồ và từng lớp, phần 3 để tập nói và tập trả lời.
 
 GitHub chỉ hiện mã của tệp HTML. Muốn xem trang thì tải về (Code, Download ZIP) rồi mở bằng trình duyệt. Mỗi trang đã có sẵn hình và phông chữ, mở được khi không có mạng.
 
