@@ -1,0 +1,42 @@
+# BTL Phân tích, thiết kế hệ thống: Điện Đóm
+
+Môn AC3010, học kỳ 26.1, lớp 174433, nhóm G12. Nộp ngày 24/12/2026.
+
+Điện Đóm là trò chơi giải đố mạch điện cho học sinh lớp 8. Repo này chỉ chứa hồ sơ bài tập lớn. Mã nguồn game nằm ở [dien-dom](https://github.com/theanhchinishin-cmyk/dien-dom).
+
+## Trong repo có gì
+
+| Tệp hoặc thư mục | Nội dung |
+| --- | --- |
+| `Bao_cao_DienDom.docx` | Báo cáo, 29 trang |
+| `Mo_ta_use_case_DienDom.docx` | Mô tả 8 use case |
+| `The_CRC_DienDom.docx` | 11 thẻ CRC |
+| `Project_Workbook_DienDom.xlsx` | Yêu cầu, truy vết, nhật ký rà soát |
+| `Slide_bao_ve_DienDom.pptx` | 13 slide bảo vệ, có ghi chú người nói |
+| `so_do/` | 17 sơ đồ, mỗi sơ đồ có `.drawio` để sửa và `.png` để xem |
+| `minh_chung/` | Ảnh chụp lúc bot chạy thử |
+| `trang_ca_nhan/` | 5 trang HTML, mỗi người một trang |
+
+## Phân công
+
+| Thành viên | MSSV | Use case | Trang riêng |
+| --- | --- | --- | --- |
+| Trần Thế Quang | 202411991 | UC-03 | `trang_ca_nhan/quang.html` |
+| Hoàng Mạc Gia Phú | 202411985 | UC-05, UC-06 | `trang_ca_nhan/phu.html` |
+| Nguyễn Công Thắng | 202412003 | UC-04 | `trang_ca_nhan/thang.html` |
+| Nguyễn Lê Hồng Nhung | 202411982 | UC-01, UC-07 | `trang_ca_nhan/nhung.html` |
+| Vũ Minh Phát | 202411983 | UC-02 | `trang_ca_nhan/phat.html` |
+
+GitHub chỉ hiện mã của tệp HTML. Muốn xem trang thì tải về (Code, Download ZIP) rồi mở bằng trình duyệt. Mỗi trang đã có sẵn hình và phông chữ, mở được khi không có mạng.
+
+## Còn phải làm trước khi nộp
+
+- Mỗi người tự thử lại kịch bản của mình và ghi kết quả vào mục 3.2.
+- Viết lại các đoạn “Bản nháp do AI soạn” bằng lời của mình, ghi đóng góp thật ở mục 5.
+- Chốt kẽ hở gợi ý của UC-04: sửa game hay sửa REQ-07.
+- Mở sách giáo khoa kiểm lại số trang và kí hiệu điốt, LED.
+- Điền hết các chỗ trong [ngoặc vuông], rồi xuất PDF.
+
+## Khai báo AI
+
+Bản nháp của hồ sơ, sơ đồ, 5 trang HTML và lần chạy thử bằng bot do Claude (Claude Code) làm. Chi tiết ở mục 5 của báo cáo.
