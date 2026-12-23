@@ -8,7 +8,7 @@ Môn AC3010, học kỳ 26.1, lớp 174433, nhóm G12. Nộp ngày 24/12/2026.
 
 | Tệp hoặc thư mục | Nội dung |
 | --- | --- |
-| `Bao_cao_DienDom.docx` | Báo cáo, 38 trang, có mục lục |
+| `Bao_cao_DienDom.docx` | Báo cáo, 40 trang, có mục lục |
 | `Mo_ta_use_case_DienDom.docx` | Mô tả 8 use case (báo cáo chép lại ở mục 2.3) |
 | `The_CRC_DienDom.docx` | 11 thẻ CRC |
 | `Project_Workbook_DienDom.xlsx` | Yêu cầu, truy vết, nhật ký rà soát |
@@ -36,7 +36,9 @@ GitHub chỉ hiện mã của tệp HTML. Muốn xem trang thì tải về (Code
 
 - Mỗi người tự thử lại kịch bản của mình và ghi kết quả vào mục 3.2.
 - Viết lại các đoạn “Bản nháp do AI soạn” bằng lời của mình, ghi đóng góp thật ở mục 5.
-- Chốt kẽ hở gợi ý của UC-04: sửa game hay sửa REQ-07.
+- REQ-07 đã sửa theo game (23/12/2026). Thắng đọc lại và ghi lý do nhóm chọn cách này.
+- REQ-15 (âm thanh) viết thêm ngày 23/12/2026 theo game. Mức Could do AI đề xuất, cả nhóm xác nhận.
+- SD-01 đến SD-04, COM-02, COM-03 và CD-01 có bản mới ngày 23/12/2026. Người phụ trách mở hình trong `so_do` đọc lại.
 - Mở sách giáo khoa kiểm lại số trang và kí hiệu điốt, LED.
 - Sửa yêu cầu hoặc mô tả use case thì sửa cả mục 1.4, 2.3 trong báo cáo.
 - Điền hết các chỗ trong [ngoặc vuông]. Bấm vào mục lục, nhấn F9 để cập nhật số trang, rồi xuất PDF.
