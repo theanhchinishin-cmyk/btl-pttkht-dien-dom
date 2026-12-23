@@ -12,7 +12,8 @@ Môn AC3010, học kỳ 26.1, lớp 174433, nhóm G12. Nộp ngày 24/12/2026.
 | `Mo_ta_use_case_DienDom.docx` | Mô tả 8 use case (báo cáo chép lại ở mục 2.3) |
 | `The_CRC_DienDom.docx` | 11 thẻ CRC |
 | `Project_Workbook_DienDom.xlsx` | Yêu cầu, truy vết, nhật ký rà soát |
-| `Slide_bao_ve_DienDom.pptx` | 13 slide bảo vệ, có ghi chú người nói |
+| `Slide_thuyet_trinh_DienDom.pptx` | 27 slide để chiếu khi thuyết trình, làm trên mẫu HUST 2026, có lời nói nháp do AI soạn |
+| `Slide_bao_ve_DienDom.pptx` | Bản slide đầu tiên, 13 slide |
 | `so_do/` | 17 sơ đồ, mỗi sơ đồ có `.drawio` để sửa và `.png` để xem |
 | `minh_chung/` | Ảnh chụp lúc bot chạy thử |
 | `giao_dien/` | 8 ảnh màn hình game dùng ở mục 1.3 của báo cáo |
